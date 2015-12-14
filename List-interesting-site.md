@@ -12,3 +12,6 @@
 * Thou shalt be clear what type of input is expected
 
 [The 10 Commandments of Good Form Design on the Web](http://mono.company/journal/design-practice/the-10-commandments-of-good-form-design-on-the-web/)
+
+Зачем нужны plain-text письма, и как их нужно делать: 6 советов
+http://habrahabr.ru/company/pechkin/blog/272971/
